@@ -1,0 +1,20 @@
+{
+    "version":  "1.0.1",
+    "code":  10001,
+    "min":  "1.0.1",
+    "notes":  "What is new: testing",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.1/rocketdelivery-arm64-v8a.apk",
+                                   "sha256":  "4f68b2fc0951c21537ea308c7a002d7bbe0dcb8d20f00806c133eae693a6203b"
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.1/rocketdelivery-armeabi-v7a.apk",
+                                     "sha256":  "543ec0c10bda44ff074c82cfde88fc5c65b00c68cbb080b121660959cb001c24"
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.1/rocketdelivery-x86_64.apk",
+                                "sha256":  "101e4663f93797dd08a307859d3747a5cc52038d44b0df8c5f822cabb83aad2a"
+                            }
+             }
+}
