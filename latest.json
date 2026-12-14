@@ -1,20 +1,25 @@
 {
-    "version":  "1.0.2",
-    "code":  10002,
-    "min":  "1.0.1",
-    "notes":  "Test update",
+    "version":  "1.0.3",
+    "code":  10003,
+    "notes":  "App have auto update feature",
+    "min_version":  "",
+    "published_at":  "2026-12-14T11:44:52Z",
+    "commit":  "77cf9146d051de9b812f90c567e4b3f45874a090",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.2/rocketdelivery-arm64-v8a.apk",
-                                   "sha256":  "c538c7f2193e7603e80c62dc957cb3b48685e42709ec7133d32cc4ba1ba06166"
+                                   "url":  "https://github.com/abtpltd/rocketDelivery-updates/releases/download/v1.0.3/RocketDelivery-1.0.3-arm64-v8a.apk",
+                                   "sha256":  "f2841da11209d99f122b65141ac1ff23780d854d4c0ac5824ace451cd19ced3d",
+                                   "size":  20905730
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.2/rocketdelivery-armeabi-v7a.apk",
-                                     "sha256":  "ddfd5b00ecee658038ee54f653449607be129d6b8119b066ad5e1d6eb3ca7a9e"
+                                     "url":  "https://github.com/abtpltd/rocketDelivery-updates/releases/download/v1.0.3/RocketDelivery-1.0.3-armeabi-v7a.apk",
+                                     "sha256":  "2594bd54a2b3b717fbc63cae61af6ff3c0743854b456558202a374a0429ca8e8",
+                                     "size":  18461902
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/abtpltd/rocketDelivery-updates/raw/HEAD/releases/1.0.2/rocketdelivery-x86_64.apk",
-                                "sha256":  "3a2bb43c6d19f3824064d0e4c2943004b990a2bd4b05b03f08eb74c6d36bbb8f"
+                                "url":  "https://github.com/abtpltd/rocketDelivery-updates/releases/download/v1.0.3/RocketDelivery-1.0.3-x86_64.apk",
+                                "sha256":  "71a5933e3650966c66f9ffa5c7787124f6a5d6b74d8c4a73c4b4cb7a4da2e169",
+                                "size":  22455038
                             }
              }
 }
